@@ -21,7 +21,7 @@
 
 ---
 
-## 👨‍💻 `whoami`
+## 👨‍💻
 
 I'm **Sunal**, a CSE student at **VIT Chennai** who enjoys learning by building.
 
