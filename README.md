@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./sunal_github_loading.gif" width="420" alt="Sunal Sharma">
 
 # Hey, I'm Sunal 👋
 
